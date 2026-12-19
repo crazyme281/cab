@@ -1,0 +1,24 @@
+:root {
+  --ion-font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  --ion-background-color: #fff7fa;
+  --ion-text-color: #3a1424;
+  --ion-color-primary: #8a0b3c;
+  --ion-color-primary-rgb: 138, 11, 60;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #790a35;
+  --ion-color-primary-tint: #951f50;
+  --ion-color-secondary: #f4a9c1;
+  --ion-color-secondary-rgb: 244, 169, 193;
+  --ion-color-secondary-contrast: #3a1424;
+  --ion-color-secondary-contrast-rgb: 58, 20, 36;
+  --ion-color-secondary-shade: #d795aa;
+  --ion-color-secondary-tint: #f5b2c8;
+  --ion-toolbar-background: #ffffff;
+  --ion-toolbar-color: #8a0b3c;
+  --ion-tab-bar-background: #ffffff;
+  --ion-tab-bar-color-selected: #8a0b3c;
+  --ion-item-background: #ffffff;
+}
+ion-title, h1, h2, .brand { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; }
+ion-title { font-size: 1.5rem; }
